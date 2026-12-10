@@ -100,7 +100,7 @@
     "mapping": "Infraestructura",
     "fichero": "infraestructura",
     "descripcion": "Transformación de datos de infraestructuras y equipamientos municipales a RDF para representar instalaciones, tipologías, ubicaciones, características y relaciones con otros elementos del entorno urbano mediante la ontología EDINT Infraestructura.",
-    "dominio": "Infraestructura",
+    "dominio": "Infraestructura urbana",
     "documentacion": "https://jatoledo.github.io/catalogo-mappings/mapping_doc/infraestructura-rmldoc/",
     "recursos": [
       {
