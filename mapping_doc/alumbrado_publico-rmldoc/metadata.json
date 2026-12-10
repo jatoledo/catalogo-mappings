@@ -1,0 +1,17 @@
+{
+  "title": "Mappings RML para transformar datos de Alumbrado Público a RDF (EDINT Alumbrado Público)",
+  "version": "1.0.0",
+  "release": "10-12-2026",
+  "authors": "Jhon Toledo",
+  "description": "Este conjunto de mappings RML transforma datos de alumbrado público a RDF, utilizando la ontología EDINT Alumbrado Público y otros vocabularios complementarios. El objetivo es generar un grafo RDF interoperable para representar luminarias, puntos de alumbrado, centros de control, suministros eléctricos y su localización geográfica, a partir de un conjunto de datos procedente de un sistema de monitorización energética del alumbrado público. Dicho conjunto de datos recoge información sobre los dispositivos, el consumo energético.",
+  "serializations": [
+    {
+      "label": "YARRRML",
+      "filename": "alumbrado_publico.yml"
+    },
+    {
+      "label": "RML / Turtle",
+      "filename": "alumbrado_publico.rml.ttl"
+    }
+  ]
+}
