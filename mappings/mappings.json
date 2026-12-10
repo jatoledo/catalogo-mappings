@@ -166,6 +166,30 @@
       "url": "https://github.com/jatoledo/catalogo-mappings/tree/main/mapping_doc/fotovoltaica_energy_threephase-rmldoc",
       "icon": "fa-brands fa-github"
     }
+    ]
+  },
+  {
+  "mapping": "Alumbrado Público",
+  "fichero": "alumbrado_publico",
+  "descripcion": "Transformación de datos de alumbrado público a RDF para representar luminarias, puntos de alumbrado, centros de control, suministros eléctricos, direcciones postales y su localización geográfica, mediante la ontología EDINT Alumbrado Público y otros vocabularios complementarios.",
+  "dominio": "Alumbrado Público",
+  "documentacion": "https://jatoledo.github.io/catalogo-mappings/mapping_doc/alumbrado_publico-rmldoc/",
+  "recursos": [
+    {
+      "nombre": "RML / Turtle",
+      "url": "https://jatoledo.github.io/catalogo-mappings/mapping_doc/alumbrado_publico-rmldoc/alumbrado_publico.rml.ttl",
+      "icon": "fa-solid fa-code"
+    },
+    {
+      "nombre": "YARRRML",
+      "url": "https://jatoledo.github.io/catalogo-mappings/mapping_doc/alumbrado_publico-rmldoc/alumbrado_publico.yml",
+      "icon": "fa-solid fa-file-lines"
+    },
+    {
+      "nombre": "Repositorio",
+      "url": "https://github.com/jatoledo/catalogo-mappings/tree/main/mapping_doc/alumbrado_publico-rmldoc",
+      "icon": "fa-brands fa-github"
+    }
   ]
 }
 
