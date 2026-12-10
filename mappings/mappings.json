@@ -172,7 +172,7 @@
   "mapping": "Alumbrado Público",
   "fichero": "alumbrado_publico",
   "descripcion": "Transformación de datos de alumbrado público a RDF para representar luminarias, puntos de alumbrado, centros de control, suministros eléctricos, direcciones postales y su localización geográfica, mediante la ontología EDINT Alumbrado Público y otros vocabularios complementarios.",
-  "dominio": "Alumbrado Público",
+  "dominio": "Infraestructura urbana",
   "documentacion": "https://jatoledo.github.io/catalogo-mappings/mapping_doc/alumbrado_publico-rmldoc/",
   "recursos": [
     {
