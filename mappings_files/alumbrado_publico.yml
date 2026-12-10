@@ -1,0 +1,68 @@
+prefixes:
+  edintalu: https://edint.es/def/alumbrado-publico#
+  edintinf: https://edint.es/def/infraestructura#
+  edintkosinftype: https://edint.es/kos/InfrastructureType/
+  esdir: http://vocab.linkeddata.es/datosabiertos/def/urbanismo-infraestructuras/address-postal#
+  gsp: http://www.opengis.net/ont/geosparql#
+  schema: http://schema.org/
+  dct: http://purl.org/dc/terms/
+  rdfs: http://www.w3.org/2000/01/rdf-schema#
+  rdf: http://www.w3.org/1999/02/22-rdf-syntax-ns#
+  xsd: http://www.w3.org/2001/XMLSchema#
+
+
+sources:
+# El conjunto de datos corresponde a un sistema de monitorización energética del alumbrado público
+# recogen información sobre los dispositivos, el consumo energético,
+# las magnitudes eléctricas de un sistema trifásico,
+# la calidad del suministro, la configuración de los equipos y su localización geográfica.
+  alumbrado-source: ['6_luminaire_alumbrado_publico_muestra.csv~csv']
+
+mappings:
+  # Alumbrado público
+  controlCenter:
+    sources:
+      - alumbrado-source
+    s: https://example.org/recurso/controlCenter/$(city)
+    po:
+      - [a, edintalu:ControlCenter]
+      - [dct:identifier, $(city)]
+      - [rdfs:label, $(city)]
+      - [edintalu:hasSupply, "https://example.org/recurso/suministro-electrico/$(idluminary)~iri"]
+  # Luminaria
+  luminaire:
+    sources:
+      - alumbrado-source
+    s: https://example.org/recurso/luminaria/$(idluminary)
+    po:
+      - [a, edintalu:Luminaire]
+      - [dct:identifier, $(idluminary)]
+
+  streetlight:
+    sources:
+      - alumbrado-source
+    s: https://example.org/recurso/streetLight/$(city)
+    po:
+      - [a, edintalu:StreetLight]
+      - [dct:identifier, $(idluminary)]
+      - [schema:address, "https://example.org/recurso/direccion-postal/$(city)~iri"]
+      - [edintalu:controlCenter,"https://example.org/recurso/controlCenter/$(city)~iri"]
+      - [gsp:asWKT, "POINT ($(longitude) $(latitude))", gsp:wktLiteral]
+
+  direccion-postal:
+    sources:
+      - alumbrado-source
+    s: https://example.org/recurso/direccion-postal/$(city)
+    po:
+      - [a, esdir:DireccionPostal]
+      - [schema:streetAddress, $(address_street)]
+      - [schema:addressLocality,$(address_locality)]
+      - [schema:addressCountry, $(address_country)]
+
+  electricitySupply:
+    sources:
+      - alumbrado-source
+    s: https://example.org/recurso/suministro-electrico/$(idluminary)
+    po:
+      - [a, esdir:ElectricitySupply]
+      - [edintalu:voltage, $(voltagel1)] # Se puede añadir mas valores o hacerlo a traves de qudt values con mejoras en los datos y la onto.
